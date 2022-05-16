@@ -1,8 +1,8 @@
 # My menu
 * [Home][home]
-* [Technical documentation][techdocs]
-* [User manual][usermanual]
+* [Starting using Cosmos][starting]
+* [Features][features]
 
-[home]: https://github.com/myproject/wiki/Home
-[techdocs]: https://github.com/myproject/wiki/Technical-documentation
-[usermanual]: https://github.com/myproject/wiki/User-manual
+[home]: https://github.com/DyLaNHurtado/cosmos-chat/wiki/Home
+[starting]: https://github.com/DyLaNHurtado/cosmos-chat/wiki/Starting-using-Cosmos
+[features]: https://github.com/myproject/wiki/Features
