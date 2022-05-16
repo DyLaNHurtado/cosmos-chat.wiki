@@ -11,8 +11,8 @@
 
 ***
 
-<a href="" target="_blank"><p align="center"><b>1. Home</b></p></a>
-<a href="" target="_blank"><p align="center"><b>2. Starting using Cosmos</b></p></a>
-<a href="" target="_blank"><p align="center"><b>3. Features</b></p></a>
-<a href="" target="_blank"><p align="center"><b>4. Contribute to this project</b></p></a>
+<a href="/DyLaNHurtado/cosmos-chat/wiki/Home" target="_blank"><p align="center"><b>1. Home</b></p></a>
+<a href="/DyLaNHurtado/cosmos-chat/wiki/Starting-using-Cosmos" target="_blank"><p align="center"><b>2. Starting using Cosmos</b></p></a>
+<a href="/DyLaNHurtado/cosmos-chat/wiki/Features" target="_blank"><p align="center"><b>3. Features</b></p></a>
+<a href="/DyLaNHurtado/cosmos-chat/wiki/Contribute-to-this-project" target="_blank"><p align="center"><b>4. Contribute to this project</b></p></a>
 
