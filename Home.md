@@ -11,7 +11,8 @@
 
 ***
 
-<a href="" target="_blank"><p align="center"><b>1. Starting using Cosmos</b></p></a>
-<a href="" target="_blank"><p align="center" ><b>2. Features</b></p></a>
-<a href="" target="_blank"><p align="center"><b>3. Contribute to this project</b></p></a>
+<a href="" target="_blank"><p align="center"><b>1. Home</b></p></a>
+<a href="" target="_blank"><p align="center"><b>2. Starting using Cosmos</b></p></a>
+<a href="" target="_blank"><p align="center"><b>3. Features</b></p></a>
+<a href="" target="_blank"><p align="center"><b>4. Contribute to this project</b></p></a>
 
