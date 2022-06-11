@@ -3,52 +3,40 @@
 
 <p align="center">
 
-<h2>1. Deploy the back-end project with Docker</h2>
+Hay varias tecnicas de despligue implicadas en el proyecto.
 
-* <b>Clone <a href="https://github.com/DyLaNHurtado/chat-api-node.git" target="_blank">the repository</a></b> with this shell command:
-
-```
-git clone https://github.com/DyLaNHurtado/chat-api-node.git
-```
-* <b>Execute this command</b> to deploy the docker container:
+En primer lugar he utilizado [Netlify](https://www.netlify.com/) para alojar el sito web en una direccion HTTPS y he desplegado el Back-end sobre [Mogenius](https://mogenius.com/home).
 
 
-```
-docker-compose up -d
-```
+<p align="center">
+	<a href="https://cosmos-chat.netlify.app/"><img src="https://raw.githubusercontent.com/DyLaNHurtado/chat-angular/develop/src/assets/img/logo.png" height="200px"/></a>
+</p>
+Por lo que si quieres usar Cosmos tan solo pulsa en la imagen y te llevará a la página en cuestión.
 
-<h6> <i>PD: The argument -d  is to run it in daemon mode and have the console available</i></h6>
+Por otra parte si no te interesa este servicio o esta caido. Puedes ejecutar el docker-compose que utiliza las imagenes de los contenedores subidos a Docker Hub. 
 
-***
+### ¿ Como ejecutar el docker-compose ?
 
-<h2 > 2. Deploy front-end project :</h3>
-<h4 ><i>(there are two ways)</i></h4>
+Tendrás que seguir una serie de comandos.
 
-***
-
-
-
- <h3> * Up the docker-container (like previous step)</h3>
-
- * <b>Clone <a href="https://github.com/DyLaNHurtado/chat-angular.git" target="_blank">the repository</a></b> with this shell command:
-
+Lo primero es clonar el proyecto
 
 ```
-git clone https://github.com/DyLaNHurtado/chat-angular.git
+git clone https://github.com/DyLaNHurtado/cosmos-chat.git
 ```
 
-* <b>Execute this command</b> to deploy the docker container:
+Despues nos dirigimos a la carpeta y ejecutamos lo siguiente:
+
+```
+docker-compose up
+```
+O si prefieres tener esa terminal libre y no ver los logs
+
 
 ```
 docker-compose up -d
 ```
 
-* Go to <a href="https:http://localhost:4200/" target="_blank"><b>http://localhost:4200/</b></a> and that it!
-
-<h6> <i>PD: The argument -d  is to run it in daemon mode and have the console available</i></h6>
-
-<h3> * Or go to the link of Netlify</h3>
-
-<a href="https://github.com/DyLaNHurtado/chat-angular.git" target="_blank"> ** Link not created ** </a>
+Cualquier problema puedes escribirme un correo :  <a href="mailto:dylanhurtado43@gmail.com" target="_blank" rel="noreferrer">dylanhurtado43@gmail.com</a>
 
 </p>
